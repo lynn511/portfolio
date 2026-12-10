@@ -34,6 +34,22 @@
   ],
   "projects": [
     {
+      "id": "energy-internet-explainer",
+      "title": "Energy Internet Explainer",
+      "categories": [
+        "Energy Internet",
+        "GNNs",
+        "Multi-Agent Systems",
+        "Interactive",
+        "Science Communication"
+      ],
+      "shortDescription": "An interactive explainer of my MSc thesis on power packet routing, following one energy request through the grid in 9 short chapters with simulations of GNN routing, congestion and multi-agent coordination.",
+      "techStack": [],
+      "links": {
+        "liveDemo": "https://energy-internet-explainer.vercel.app/"
+      }
+    },
+    {
       "id": "agentic-hw-sw-codesign-edge-ai",
       "title": "Agentic Hardware/Software Co-Design for Edge AI",
       "event": "A\u00b3 CHIA Hackathon 2026, A\u00b3 Workshop at MICRO 2026",
@@ -106,21 +122,6 @@
       "links": {
         "github": "https://github.com/lynn511/Graph-Rag-Halytech"
       }
-    },
-    {
-      "id": "gnn-power-packet-routing",
-      "title": "GNN Power Packet Routing",
-      "categories": [
-        "ML",
-        "Research"
-      ],
-      "shortDescription": "MSc thesis hybrid GNN/GAT + multi-agent system for intelligent power-packet routing in Energy Internet networks.",
-      "techStack": [
-        "PyTorch",
-        "GAT",
-        "SPADE"
-      ],
-      "links": {}
     }
   ],
   "blogs": [
