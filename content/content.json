@@ -294,6 +294,7 @@
         "Hadi Fadlallah",
         "Lynn El Moussaoui"
       ],
+      "description": "IEEE research paper proposing a federated framework for context-aware data quality assessment in IoT and wireless sensor networks.",
       "venue": "IEEE MENACOMM",
       "shortVenue": "MENACOMM 2025",
       "year": 2025,
@@ -530,7 +531,7 @@
   "education": [
     {
       "degree": "Master of Science in Artificial Intelligence",
-      "institution": "Saint Joseph University of Beirut \u2014 ESIB",
+      "institution": "Saint Joseph University of Beirut (USJ)",
       "location": "Lebanon",
       "startDate": "2024-09-01",
       "endDate": "2026-06-01",

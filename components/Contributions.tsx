@@ -9,6 +9,7 @@ type ImageBackground = 'light' | 'dark'
 export interface Publication {
   title: string
   authors: string[]
+  description?: string
   venue: string
   shortVenue: string
   year: number
@@ -194,7 +195,12 @@ const Contributions: FC<Props> = ({ publications, press, highlightAuthor }) => {
                   </>
                 }
                 eyebrow={`${p.venue}, ${p.year}`}
-                body={<AuthorList authors={p.authors} highlight={highlightAuthor} />}
+                body={
+                  <>
+                    <AuthorList authors={p.authors} highlight={highlightAuthor} />
+                    {p.description && <p className="mt-2">{p.description}</p>}
+                  </>
+                }
                 link={p.link}
                 linkLabel="Read the paper"
               />
