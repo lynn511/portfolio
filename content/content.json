@@ -34,6 +34,28 @@
   ],
   "projects": [
     {
+      "id": "agentic-hw-sw-codesign-edge-ai",
+      "title": "Agentic Hardware/Software Co-Design for Edge AI",
+      "event": "A\u00b3 CHIA Hackathon 2026, A\u00b3 Workshop at MICRO 2026",
+      "categories": [
+        "Edge AI",
+        "HW/SW Co-Design",
+        "Agentic AI"
+      ],
+      "shortDescription": "Agentic design-space exploration for an offline AI tutor on resource-constrained edge hardware.",
+      "highlights": [
+        "Quantized LLM inference with Qwen2.5-0.5B-Instruct and llama.cpp.",
+        "Microarchitectural simulation in gem5. Cache-energy estimation with Accelergy/McPAT.",
+        "Compared LLM-guided exploration with a seeded-random baseline across twenty candidate evaluations, with a 250-question assessment.",
+        "Multi-objective optimization and Pareto-frontier analysis: LLM-guided exploration contributed six of the seven Pareto-optimal candidates."
+      ],
+      "techStack": [
+        "gem5",
+        "llama.cpp"
+      ],
+      "links": {}
+    },
+    {
       "id": "serverless-ai-chatbot",
       "title": "Serverless AI CodeBase Auditor",
       "type": "Personal",
