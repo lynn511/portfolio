@@ -1,3 +1,4 @@
+import Image from 'next/image'
 import type { FC } from 'react'
 import SectionHeader from './SectionHeading'
 import Reveal from './ScrollReveal'
@@ -5,7 +6,10 @@ import Reveal from './ScrollReveal'
 interface Project {
   id: string
   title: string
+  event?: string
   shortDescription: string
+  highlights?: string[]
+  cardImage?: string
   categories: string[]
   techStack: string[]
   links: {
@@ -18,7 +22,10 @@ interface Project {
 interface CardData {
   id: string
   title: string
+  event?: string
   description: string
+  highlights?: string[]
+  cardImage?: string
   tags: string[]
   links: { liveDemo?: string; article?: string; github?: string }
   stripVariant: 'flagship' | 'secondary' | 'tertiary'
@@ -73,6 +80,18 @@ function Card({ card, num }: { card: CardData; num: string }) {
         </span>
       </div>
 
+      {card.cardImage && (
+        <div className="relative aspect-video overflow-hidden shrink-0 border-b-[1.5px] border-ink">
+          <Image
+            src={card.cardImage}
+            alt={card.title}
+            fill
+            sizes="(max-width: 640px) 100vw, 50vw"
+            className="object-cover motion-safe:group-hover:scale-[1.04] motion-safe:transition-transform duration-500 ease-brand"
+          />
+        </div>
+      )}
+
       {/* Body */}
       <div className="flex flex-col flex-1 p-6">
         <div className="flex items-start justify-between gap-2 mb-3">
@@ -89,9 +108,26 @@ function Card({ card, num }: { card: CardData; num: string }) {
           )}
         </div>
 
+        {card.event && (
+          <p className="text-[10px] font-heading font-semibold uppercase tracking-[0.12em] text-green-deep mb-3">
+            {card.event}
+          </p>
+        )}
+
         <p className={`text-[13px] leading-relaxed mb-5 ${card.isPlaceholder ? 'text-faint italic' : 'text-muted'}`}>
           {card.description}
         </p>
+
+        {card.highlights && card.highlights.length > 0 && (
+          <ul className="flex flex-col gap-2 mb-5">
+            {card.highlights.map((h) => (
+              <li key={h} className="flex gap-2.5 text-[13px] leading-relaxed text-muted">
+                <span className="mt-[7px] w-1.5 h-1.5 shrink-0 bg-green" aria-hidden="true" />
+                {h}
+              </li>
+            ))}
+          </ul>
+        )}
 
         {/* Tags */}
         <div className="flex flex-wrap gap-1.5 mb-5">
@@ -149,7 +185,10 @@ const Work: FC<Props> = ({ projects }) => {
   const realCards: CardData[] = projects.map((p) => ({
     id: p.id,
     title: p.title,
+    event: p.event,
     description: p.shortDescription,
+    highlights: p.highlights,
+    cardImage: p.cardImage,
     tags: [...p.categories, ...p.techStack],
     links: p.links,
     stripVariant: 'secondary',

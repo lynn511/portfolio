@@ -2,11 +2,13 @@
   "personal": {
     "fullName": "Lynn El Moussaoui",
     "displayName": "Lynn el Moussaoui",
-    "role": "AI Engineer & Researcher",
+    "role": "Applied AI Engineer",
     "bio": "I'm an AI engineer and researcher based in Beirut. I like the part of AI where an idea has to survive contact with actual code, hardware, and constraints. I build and experiment with LLM systems, graph learning, edge AI, and hardware/software co-design. A lot of my work is about understanding what makes these systems useful, efficient, and actually runnable outside ideal conditions. I also spend a questionable amount of time learning cryptography.",
-    "siteDescription": "Lynn El Moussaoui - AI engineer specializing in applied machine learning, knowledge systems, and scalable AI infrastructure. Explore projects in AI systems, MLOps, and research.",
+    "siteTitle": "Lynn el Moussaoui | Applied AI Engineer",
+    "siteDescription": "Applied AI Engineer \u00b7 Software \u00b7 Mathematics \u00b7 Research \u00b7 Workshops \u00b7 Writing",
     "profileImage": "/profile-img.jpg",
-    "siteUrl": "https://www.lynnelmoussaoui.me"
+    "siteUrl": "https://www.lynnelmoussaoui.me",
+    "cvPath": "/Lynn_El_Moussaoui_CV.pdf"
   },
   "socials": [
     {
@@ -31,6 +33,45 @@
     }
   ],
   "projects": [
+    {
+      "id": "energy-internet-explainer",
+      "title": "Energy Internet Explainer",
+      "categories": [
+        "Energy Internet",
+        "GNNs",
+        "Multi-Agent Systems",
+        "Interactive",
+        "Science Communication"
+      ],
+      "shortDescription": "An interactive explainer of my MSc thesis on power packet routing, following one energy request through the grid in 9 short chapters with simulations of GNN routing, congestion and multi-agent coordination.",
+      "techStack": [],
+      "cardImage": "/projects/energy-internet/thumbnail.jpg",
+      "links": {
+        "liveDemo": "https://energy-internet-explainer.vercel.app/"
+      }
+    },
+    {
+      "id": "agentic-hw-sw-codesign-edge-ai",
+      "title": "Agentic Hardware/Software Co-Design for Edge AI",
+      "event": "A\u00b3 CHIA Hackathon 2026, A\u00b3 Workshop at MICRO 2026",
+      "categories": [
+        "Edge AI",
+        "HW/SW Co-Design",
+        "Agentic AI"
+      ],
+      "shortDescription": "Agentic design-space exploration for an offline AI tutor on resource-constrained edge hardware.",
+      "highlights": [
+        "Quantized LLM inference with Qwen2.5-0.5B-Instruct and llama.cpp.",
+        "Microarchitectural simulation in gem5. Cache-energy estimation with Accelergy/McPAT.",
+        "Compared LLM-guided exploration with a seeded-random baseline across twenty candidate evaluations, with a 250-question assessment.",
+        "Multi-objective optimization and Pareto-frontier analysis: LLM-guided exploration contributed six of the seven Pareto-optimal candidates."
+      ],
+      "techStack": [
+        "gem5",
+        "llama.cpp"
+      ],
+      "links": {}
+    },
     {
       "id": "serverless-ai-chatbot",
       "title": "Serverless AI CodeBase Auditor",
@@ -82,24 +123,44 @@
       "links": {
         "github": "https://github.com/lynn511/Graph-Rag-Halytech"
       }
-    },
-    {
-      "id": "gnn-power-packet-routing",
-      "title": "GNN Power Packet Routing",
-      "categories": [
-        "ML",
-        "Research"
-      ],
-      "shortDescription": "MSc thesis hybrid GNN/GAT + multi-agent system for intelligent power-packet routing in Energy Internet networks.",
-      "techStack": [
-        "PyTorch",
-        "GAT",
-        "SPADE"
-      ],
-      "links": {}
     }
   ],
   "blogs": [
+    {
+      "slug": "on_photorealism_apple_reference_image",
+      "title": "On Photorealism: Cryptography in Apple Reference Image",
+      "date": "2026-09-30",
+      "description": "The limits of proving a photo is real.",
+      "coverImage": "https://miro.medium.com/v2/resize:fit:1400/format:webp/0*1FNe3haiSTEx7smS",
+      "tags": [
+        "Cryptography"
+      ],
+      "featured": true,
+      "url": "https://medium.com/munchy-bytes/on-photorealism-cryptography-in-apple-reference-image-7b4ec30307f6"
+    },
+    {
+      "slug": "age_verification_chat_control",
+      "title": "Age Verification and Chat Control",
+      "date": "2026-07-29",
+      "coverImage": "https://miro.medium.com/v2/resize:fit:1400/format:webp/0*WsH2Shttrv9VsM9M",
+      "tags": [
+        "Privacy & Policy"
+      ],
+      "featured": true,
+      "url": "https://medium.com/munchy-bytes/age-verification-and-chat-control-4b3ba7b57140"
+    },
+    {
+      "slug": "symmetric_key_quantum_attacks",
+      "title": "Cryptography: Symmetric Key Quantum Attacks",
+      "date": "2026-07-04",
+      "description": "The Impact of Grover's Algorithm on Symmetric Encryption",
+      "coverImage": "https://miro.medium.com/v2/resize:fit:1400/format:webp/0*XXtCdxoOmNttLzE2",
+      "tags": [
+        "Cryptography"
+      ],
+      "featured": true,
+      "url": "https://medium.com/munchy-bytes/cryptography-symmetric-key-quantum-attacks-6b8fc284ba36"
+    },
     {
       "slug": "mlops_v3_iac",
       "title": "MLOps V3: Infrastructure as Code (IaC)",
@@ -191,6 +252,13 @@
   ],
   "workshops": [
     {
+      "title": "AI for Impact \u2013 Lebanon Youth Hackathon 2026",
+      "role": "Speaker & Technical Mentor",
+      "organizer": "SocialLab \u00b7 Lebanese American University (LAU), Byblos \u00b7 November 2026",
+      "description": "Gave a session on responsible and impactful AI use and mentored student teams building solutions to healthcare and environmental challenges.",
+      "photo": "/workshops/lau-hackathon-2026.jpg"
+    },
+    {
       "title": "AI Workshop: BAU",
       "organizer": "Beirut Arab University",
       "description": "Delivered a 3-hour hands-on workshop on AI fundamentals and practical Python applications.",
@@ -233,41 +301,66 @@
       "photo": "/contributions/daher_foundation.png"
     }
   ],
-  "contributions": [
+  "publications": [
     {
-      "title": "FedDQ",
-      "date": "2025-02-21",
-      "organizer": "IEEE MENACOMM 2025 LAU BYBLOS",
+      "title": "Evaluating Temporal Evidence in LLM-Assisted Sensor Data Cleaning",
+      "authors": [
+        "Hadi Fadlallah",
+        "Lynn El Moussaoui"
+      ],
+      "venue": "International Conference on Networks (ICONET)",
+      "shortVenue": "ICONET 2026",
+      "year": 2026,
+      "status": "Published",
+      "photo": "/contributions/iconet-2026.png",
+      "imageFit": "contain",
+      "imageBackground": "dark"
+    },
+    {
+      "title": "GNN-Assisted Power Packet Routing with Multi-Agent Reservation for Energy Internet Networks",
+      "authors": [
+        "Lynn El Moussaoui",
+        "Hadi Kanaan",
+        "Amani Fawaz"
+      ],
+      "venue": "IEEE Industrial Electronics Society Conference (IECON)",
+      "shortVenue": "IECON 2026",
+      "year": 2026,
+      "status": "Published",
+      "photo": "/contributions/iecon-2026.png",
+      "imageFit": "contain",
+      "imageBackground": "light"
+    },
+    {
+      "title": "FedDQ: An Intelligent Federated Data Quality Assessment for Wireless Sensor Networks",
+      "authors": [
+        "Ahmad Traboulsi",
+        "Hadi Fadlallah",
+        "Lynn El Moussaoui"
+      ],
       "description": "IEEE research paper proposing a federated framework for context-aware data quality assessment in IoT and wireless sensor networks.",
-      "link": "https://ieeexplore.ieee.org/document/10910992/",
-      "photo": "/contributions/contributions.jpg",
-      "type": "research"
+      "venue": "IEEE MENACOMM",
+      "shortVenue": "MENACOMM 2025",
+      "year": 2025,
+      "status": "Published",
+      "link": "https://ieeexplore.ieee.org/document/10910992",
+      "photo": "/contributions/contributions.jpg"
+    }
+  ],
+  "press": [
+    {
+      "title": "\u00c0 la LAU, un hackathon lyc\u00e9en met l\u2019IA au service du Liban",
+      "organizer": "L'Orient-Le Jour",
+      "description": "Quoted in L'Orient-Le Jour (2026) on the AI for Impact \u2013 Lebanon Youth Hackathon 2026 at LAU Byblos.",
+      "link": "https://www.lorientlejour.com/article/1555659/a-la-lau-un-hackathon-lyceen-met-lia-au-service-du-liban.html",
+      "photo": "/contributions/olj-2026-hackathon.jpg"
     },
     {
       "title": "AI Accessibility & Science Communication",
       "organizer": "L'Orient-Le Jour",
       "description": "Featured in L'Orient-Le Jour (2024) for efforts to make artificial intelligence concepts accessible to the public.",
       "link": "https://www.lorientlejour.com/article/1363911/lynn-el-moussaoui-entre-ethique-et-vulgarisation-des-sciences-au-service-de-la-societe.html",
-      "photo": "/contributions/lynn_olj.jpg",
-      "type": "press"
-    },
-    {
-      "title": "Evaluating Temporal Evidence in LLM-Assisted Sensor Data Cleaning",
-      "organizer": "ICONET 2026",
-      "description": "Authors: Hadi Fadlallah, Lynn El Moussaoui",
-      "photo": "/contributions/iconet-2026.png",
-      "imageFit": "contain",
-      "imageBackground": "dark",
-      "type": "research"
-    },
-    {
-      "title": "GNN-Assisted Power Packet Routing with Multi-Agent Reservation for Energy Internet Networks",
-      "organizer": "IECON 2026",
-      "description": "MSc thesis research on GNN-assisted power packet routing with multi-agent reservation for Energy Internet networks.",
-      "photo": "/contributions/iecon-2026.png",
-      "imageFit": "contain",
-      "imageBackground": "light",
-      "type": "research"
+      "photo": "/contributions/lynn_olj.jpg"
     }
   ],
   "experience": [
@@ -489,11 +582,11 @@
   "education": [
     {
       "degree": "Master of Science in Artificial Intelligence",
-      "institution": "Saint Joseph University of Beirut \u2014 ESIB",
+      "institution": "Saint Joseph University of Beirut (USJ)",
       "location": "Lebanon",
       "startDate": "2024-09-01",
-      "endDate": "2026-05-01",
-      "description": "Specialization in applied machine learning, knowledge systems, and scalable AI infrastructure. Thesis: GNN-Assisted Power Packet Routing for Energy Internet Networks."
+      "endDate": "2026-06-01",
+      "description": "Specialization in applied machine learning, knowledge systems, and scalable AI infrastructure. Thesis: GNN-Assisted Power Packet Routing for Energy Internet Networks, defended June 2026."
     },
     {
       "degree": "Bachelor of Science in Mathematics and Data Science",

@@ -2,8 +2,9 @@ import content from '@/content/content.json'
 import About from '@/components/About'
 import Blog from '@/components/Blog'
 import Contributions, {
-  type Contribution,
-  isContributionType,
+  type Publication,
+  type PressItem,
+  isPublicationStatus,
   isImageFit,
   isImageBackground,
 } from '@/components/Contributions'
@@ -18,21 +19,27 @@ import Work from '@/components/Work'
 import Workshops from '@/components/Workshops'
 
 export default function Home() {
-  const { personal, socials, projects, blogs, workshops, contributions, skills, experience, education } =
+  const { personal, socials, projects, blogs, workshops, publications, press, skills, experience, education } =
     content
 
-  const validatedContributions: Contribution[] = contributions.map((c) => {
-    if (!isContributionType(c.type)) {
-      throw new Error(`Invalid contribution type "${c.type}" for "${c.title}"`)
-    }
+  function validateImage<T extends { title: string; imageFit?: string; imageBackground?: string }>(c: T) {
     if (c.imageFit !== undefined && !isImageFit(c.imageFit)) {
       throw new Error(`Invalid imageFit "${c.imageFit}" for "${c.title}"`)
     }
     if (c.imageBackground !== undefined && !isImageBackground(c.imageBackground)) {
       throw new Error(`Invalid imageBackground "${c.imageBackground}" for "${c.title}"`)
     }
-    return { ...c, type: c.type, imageFit: c.imageFit, imageBackground: c.imageBackground }
+    return { imageFit: c.imageFit, imageBackground: c.imageBackground }
+  }
+
+  const validatedPublications: Publication[] = publications.map((p) => {
+    if (!isPublicationStatus(p.status)) {
+      throw new Error(`Invalid publication status "${p.status}" for "${p.title}"`)
+    }
+    return { ...p, status: p.status, ...validateImage(p) }
   })
+
+  const validatedPress: PressItem[] = press.map((c) => ({ ...c, ...validateImage(c) }))
 
   return (
     <>
@@ -75,7 +82,11 @@ export default function Home() {
         </Reveal>
 
         <Reveal delay={0.1} className="bg-ink">
-          <Contributions contributions={validatedContributions} />
+          <Contributions
+            publications={validatedPublications}
+            press={validatedPress}
+            highlightAuthor={personal.fullName}
+          />
         </Reveal>
       </main>
 

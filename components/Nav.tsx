@@ -1,6 +1,7 @@
 'use client'
 import Link from 'next/link'
 import { useState, useEffect } from 'react'
+import content from '@/content/content.json'
 
 const links = [
   { href: '#about', label: 'About' },
@@ -55,7 +56,7 @@ export default function Nav() {
           ))}
 
           <a
-            href="/lynn-cv.pdf"
+            href={content.personal.cvPath}
             target="_blank"
             rel="noopener noreferrer"
             className="ml-3 inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-[4px] bg-green text-ink text-[11px] font-heading font-semibold uppercase tracking-[0.1em] hover:bg-green-deep transition-colors duration-200 active:scale-95 focus-ring"
@@ -108,7 +109,7 @@ export default function Nav() {
             </Link>
           ))}
           <a
-            href="/lynn-cv.pdf"
+            href={content.personal.cvPath}
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-1.5 px-4 py-2.5 mt-4 rounded-[4px] bg-green text-ink text-[11px] font-heading font-semibold uppercase tracking-[0.1em] w-fit hover:bg-green-deep transition-colors focus-ring"
