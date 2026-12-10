@@ -125,6 +125,41 @@
   ],
   "blogs": [
     {
+      "slug": "on_photorealism_apple_reference_image",
+      "title": "On Photorealism: Cryptography in Apple Reference Image",
+      "date": "2026-09-30",
+      "description": "The limits of proving a photo is real.",
+      "coverImage": "https://miro.medium.com/v2/resize:fit:1400/format:webp/0*1FNe3haiSTEx7smS",
+      "tags": [
+        "Cryptography"
+      ],
+      "featured": true,
+      "url": "https://medium.com/munchy-bytes/on-photorealism-cryptography-in-apple-reference-image-7b4ec30307f6"
+    },
+    {
+      "slug": "age_verification_chat_control",
+      "title": "Age Verification and Chat Control",
+      "date": "2026-07-29",
+      "coverImage": "https://miro.medium.com/v2/resize:fit:1400/format:webp/0*WsH2Shttrv9VsM9M",
+      "tags": [
+        "Privacy & Policy"
+      ],
+      "featured": true,
+      "url": "https://medium.com/munchy-bytes/age-verification-and-chat-control-4b3ba7b57140"
+    },
+    {
+      "slug": "symmetric_key_quantum_attacks",
+      "title": "Cryptography: Symmetric Key Quantum Attacks",
+      "date": "2026-07-04",
+      "description": "The Impact of Grover's Algorithm on Symmetric Encryption",
+      "coverImage": "https://miro.medium.com/v2/resize:fit:1400/format:webp/0*XXtCdxoOmNttLzE2",
+      "tags": [
+        "Cryptography"
+      ],
+      "featured": true,
+      "url": "https://medium.com/munchy-bytes/cryptography-symmetric-key-quantum-attacks-6b8fc284ba36"
+    },
+    {
       "slug": "mlops_v3_iac",
       "title": "MLOps V3: Infrastructure as Code (IaC)",
       "date": "2026-04-22",
