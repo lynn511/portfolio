@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from 'next'
 import localFont from 'next/font/local'
 import { Analytics } from '@vercel/analytics/next'
+import content from '@/content/content.json'
 import './globals.css'
 
 const fontHeading = localFont({
@@ -14,21 +15,23 @@ export const viewport: Viewport = {
   initialScale: 1,
 }
 
+const { siteTitle, siteDescription, siteUrl } = content.personal
+
 export const metadata: Metadata = {
-  title: 'Lynn el Moussaoui | Applied AI Engineer',
-  description: 'Applied AI Engineer · Software · Mathematics · Research · Workshops · Writing',
-  metadataBase: new URL('https://www.lynnelmoussaoui.me'),
+  title: siteTitle,
+  description: siteDescription,
+  metadataBase: new URL(siteUrl),
   openGraph: {
-    title: 'Lynn el Moussaoui',
-    description: 'Applied AI Engineer · Software · Mathematics · Research · Workshops · Writing',
-    url: 'https://www.lynnelmoussaoui.me',
+    title: siteTitle,
+    description: siteDescription,
+    url: siteUrl,
     type: 'website',
     images: [{ url: '/og-image.png', width: 1200, height: 630 }],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Lynn el Moussaoui',
-    description: 'Applied AI Engineer · Software · Mathematics · Research · Workshops · Writing',
+    title: siteTitle,
+    description: siteDescription,
     images: ['/og-image.png'],
   },
   icons: {
