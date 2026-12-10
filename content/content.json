@@ -45,6 +45,7 @@
       ],
       "shortDescription": "An interactive explainer of my MSc thesis on power packet routing, following one energy request through the grid in 9 short chapters with simulations of GNN routing, congestion and multi-agent coordination.",
       "techStack": [],
+      "cardImage": "/projects/energy-internet/thumbnail.jpg",
       "links": {
         "liveDemo": "https://energy-internet-explainer.vercel.app/"
       }

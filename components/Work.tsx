@@ -1,3 +1,4 @@
+import Image from 'next/image'
 import type { FC } from 'react'
 import SectionHeader from './SectionHeading'
 import Reveal from './ScrollReveal'
@@ -8,6 +9,7 @@ interface Project {
   event?: string
   shortDescription: string
   highlights?: string[]
+  cardImage?: string
   categories: string[]
   techStack: string[]
   links: {
@@ -23,6 +25,7 @@ interface CardData {
   event?: string
   description: string
   highlights?: string[]
+  cardImage?: string
   tags: string[]
   links: { liveDemo?: string; article?: string; github?: string }
   stripVariant: 'flagship' | 'secondary' | 'tertiary'
@@ -76,6 +79,18 @@ function Card({ card, num }: { card: CardData; num: string }) {
           {num}
         </span>
       </div>
+
+      {card.cardImage && (
+        <div className="relative aspect-video overflow-hidden shrink-0 border-b-[1.5px] border-ink">
+          <Image
+            src={card.cardImage}
+            alt={card.title}
+            fill
+            sizes="(max-width: 640px) 100vw, 50vw"
+            className="object-cover motion-safe:group-hover:scale-[1.04] motion-safe:transition-transform duration-500 ease-brand"
+          />
+        </div>
+      )}
 
       {/* Body */}
       <div className="flex flex-col flex-1 p-6">
@@ -173,6 +188,7 @@ const Work: FC<Props> = ({ projects }) => {
     event: p.event,
     description: p.shortDescription,
     highlights: p.highlights,
+    cardImage: p.cardImage,
     tags: [...p.categories, ...p.techStack],
     links: p.links,
     stripVariant: 'secondary',
